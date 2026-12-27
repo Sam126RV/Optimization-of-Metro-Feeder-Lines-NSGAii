@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
+results/
+# Survey microdata and derived files must never be committed
+data/
+*.geojson
